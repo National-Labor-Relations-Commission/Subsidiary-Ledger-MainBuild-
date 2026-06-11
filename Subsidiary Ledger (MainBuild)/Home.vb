@@ -156,7 +156,7 @@ Public Class Home
         LoadAwardsIntoGrid()
         EnableTransparentPagesOverImage()
         LoadReferenceNumberUnbound(GetReferenceNo())
-        LoadTransactionTypeUnbound({"-- Select Transaction Type --", "Adjustment", "Collection", "Disbursement"})
+        LoadTransactionTypeUnbound({"-- Select Transaction Type --", "Collection", "Disbursement"})
         LoadUsersIntoGrid()
 
         ' Keep preview == paper and use only these margins
@@ -654,26 +654,14 @@ Public Class Home
     End Sub
 
     Public Sub LoadAwardsIntoGrid()
-        Const sql As String = "SELECT
-        r.series AS `Series`,
-        r.docket_number AS `Docket number`,
-
-        -- AWARD
-        SUM(CASE WHEN t.type = 'AWARD'        THEN 1 ELSE 0 END) AS `Awards`,
-        ROUND(SUM(CASE WHEN t.type = 'AWARD'  THEN t.amount ELSE 0 END), 2) AS `Awards amount`,
-
-        -- COLLECTION
-        SUM(CASE WHEN t.type = 'COLLECTION'   THEN 1 ELSE 0 END) AS `Collection`,
-        ROUND(SUM(CASE WHEN t.type = 'COLLECTION' THEN t.amount ELSE 0 END), 2) AS `Collection amount`,
-
-        -- DISBURSEMENT
-        SUM(CASE WHEN t.type = 'DISBURSEMENT' THEN 1 ELSE 0 END) AS `Disbursement`,
-        ROUND(SUM(CASE WHEN t.type = 'DISBURSEMENT' THEN t.amount ELSE 0 END), 2) AS `Disbursement amount`
-
-        FROM main_nlrc_db.sl_records r
-        LEFT JOIN main_nlrc_db.sl_transactions t
-       ON t.sl_records_pointer = r.pointer
-        GROUP BY r.pointer, r.series, r.docket_number;"
+        Const sql As String = "select
+        slr.series as 'Series', c.docket_number as 'Docket Number', c.employment_type_flag as 'Employment Type', pe.deploy_nature_code as 'Local / OFW', c.filed_date as 'Filed Date', 
+        UPPER(concat(u.lname, ', ', u.fname, ' ', if(u.mname = '' or u.mname is null, '', u.mname))) as 'Labor Arbiter'
+        from main_nlrc_db.sl_records slr
+        join ects.cases c on c.case_id = slr.case_id
+        join ects.case_parties cp on cp.case_id = c.case_id
+        join ects.party_employments pe on pe.party_id = cp.party_id
+        join ects_core.users u on u.user_id = c.process_by;"
         Dim dt As New DataTable()
 
         Try
@@ -1306,7 +1294,7 @@ Public Class Home
                     tbPayor1.Text = vPayor
                     tbAmount2.Text = vAmount.ToString("0.##")
                     SetComboByText(cmbCurrencyType2, vCurrency)
-                    tbConversionRate2.Text = $"{vConvRate}({vCurrency})"
+                    tbConversionRate2.Text = $"{vConvRate}"
                     tbBankServiceCharge1.Text = vBsc.ToString("0.##")
                 End Using
             End Using
@@ -1551,51 +1539,51 @@ Public Class Home
     Private Sub LoadLedgerForDocket_NoUserVars(docket As String)
         If String.IsNullOrWhiteSpace(docket) Then
             MessageBox.Show("No docket number.", "Ledger",
-                    MessageBoxButtons.OK, MessageBoxIcon.Warning)
+                        MessageBoxButtons.OK, MessageBoxIcon.Warning)
             Exit Sub
         End If
 
         ' 1) Get raw rows (include type + amount; order COLLECTION first per date) ----
-        Const sql As String =
-"
-SELECT
-    rc.transaction_date,
-    tt.transaction_name,
-    rc.reference_no,
-    tr.type AS tr_type,
-    ROUND(tr.amount, 2) AS tr_amount
-FROM main_nlrc_db.sl_receipt rc
-JOIN main_nlrc_db.sl_transactions     tr ON tr.sl_receipt_pointer   = rc.pointer
-JOIN main_nlrc_db.sl_transaction_type tt ON tt.pointer              = tr.transaction_type_pointer
-JOIN main_nlrc_db.sl_records       r  ON r.pointer                  = tr.sl_records_pointer
-WHERE r.docket_number = @d
-ORDER BY
-  rc.transaction_date,
-  CASE
-    WHEN tr.type = 'COLLECTION'
-         AND LOWER(tt.transaction_name) NOT LIKE '%fee%' THEN 0   -- credit-only first
-    WHEN LOWER(tt.transaction_name) LIKE '%fee%' THEN 1           -- fees (show both)
-    WHEN tr.type = 'DISBURSEMENT' THEN 2                          -- debit-only last
-    ELSE 3
-  END,
-  rc.reference_no,
-  tt.transaction_name
-;"
+        Dim sql As String =
+        "SELECT " & vbCrLf &
+        "    rc.transaction_date, " & vbCrLf &
+        "    tt.transaction_name, " & vbCrLf &
+        "    rc.reference_no, " & vbCrLf &
+        "    tr.type AS tr_type, " & vbCrLf &
+        "    ROUND(tr.amount, 2) AS tr_amount " & vbCrLf &
+        "FROM main_nlrc_db.sl_receipt rc " & vbCrLf &
+        "JOIN main_nlrc_db.sl_transactions     tr ON tr.sl_receipt_pointer   = rc.pointer " & vbCrLf &
+        "JOIN main_nlrc_db.sl_transaction_type tt ON tt.pointer              = tr.transaction_type_pointer " & vbCrLf &
+        "JOIN main_nlrc_db.sl_records       r  ON r.pointer                  = tr.sl_records_pointer " & vbCrLf &
+        "WHERE r.docket_number = @d " & vbCrLf &
+        "ORDER BY " & vbCrLf &
+        "  rc.transaction_date, " & vbCrLf &
+        "  CASE " & vbCrLf &
+        "    WHEN tr.type = 'COLLECTION' " & vbCrLf &
+        "         AND LOWER(tt.transaction_name) NOT LIKE '%fee%' THEN 0   " & vbCrLf &
+        "    WHEN LOWER(tt.transaction_name) LIKE '%fee%' THEN 1           " & vbCrLf &
+        "    WHEN tr.type = 'DISBURSEMENT' THEN 2                          " & vbCrLf &
+        "    ELSE 3 " & vbCrLf &
+        "  END, " & vbCrLf &
+        "  rc.reference_no, " & vbCrLf &
+        "  tt.transaction_name;"
 
         Dim raw As New DataTable()
+
         Try
             Using conn As New MySql.Data.MySqlClient.MySqlConnection(ms_connection2),
               da As New MySql.Data.MySqlClient.MySqlDataAdapter(sql, conn)
+
                 da.SelectCommand.Parameters.Add("@d", MySql.Data.MySqlClient.MySqlDbType.VarChar, 100).Value = docket
                 da.Fill(raw)
             End Using
         Catch ex As Exception
             MessageBox.Show("Failed to load ledger data: " & ex.Message, "Error",
-                    MessageBoxButtons.OK, MessageBoxIcon.Error)
+                        MessageBoxButtons.OK, MessageBoxIcon.Error)
             Exit Sub
         End Try
 
-        ' 2) Build display table with VB variables -----------------------------------
+        ' 2) Build display table --------------------------------------------------------
         Dim dt As New DataTable()
         dt.Columns.Add("Date", GetType(String))
         dt.Columns.Add("Particulars", GetType(String))
@@ -1615,21 +1603,25 @@ ORDER BY
             Dim typ As String = If(IsDBNull(r("tr_type")), "", r("tr_type").ToString().Trim())
             Dim amt As Decimal = If(IsDBNull(r("tr_amount")), 0D, Convert.ToDecimal(r("tr_amount")))
 
-            Dim isFee As Boolean = (name.IndexOf("fee", StringComparison.OrdinalIgnoreCase) >= 0)
+            Dim isFeeName As Boolean = (name.IndexOf("fee", StringComparison.OrdinalIgnoreCase) >= 0)
 
             Dim debit As Decimal = 0D
             Dim credit As Decimal = 0D
 
-            If isFee Then
-                ' Fee rows show the same amount in both Debit and Credit
+            ' RULES:
+            ' - DISBURSEMENT: always debit-only (even if "fee")
+            ' - COLLECTION + fee: show both debit and credit
+            ' - COLLECTION non-fee: credit-only
+            If String.Equals(typ, "DISBURSEMENT", StringComparison.OrdinalIgnoreCase) Then
                 debit = amt
-                credit = amt
+
             ElseIf String.Equals(typ, "COLLECTION", StringComparison.OrdinalIgnoreCase) Then
-                ' Collections show on CREDIT only
-                credit = amt
-            ElseIf String.Equals(typ, "DISBURSEMENT", StringComparison.OrdinalIgnoreCase) Then
-                ' Disbursements show on DEBIT only
-                debit = amt
+                If isFeeName Then
+                    debit = amt
+                    credit = amt
+                Else
+                    credit = amt
+                End If
             End If
 
             ' running balance (credit - debit)
@@ -1654,7 +1646,7 @@ ORDER BY
             prevRef = ref
         Next
 
-        ' 3) Bind to grid -------------------------------------------------------------
+        ' 3) Bind to grid ---------------------------------------------------------------
         With dvgLedger
             .DataSource = dt
             .ReadOnly = True

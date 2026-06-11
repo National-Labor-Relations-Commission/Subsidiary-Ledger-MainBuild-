@@ -56,7 +56,7 @@ Namespace My
         
         <Global.System.Configuration.UserScopedSettingAttribute(),  _
          Global.System.Diagnostics.DebuggerNonUserCodeAttribute(),  _
-         Global.System.Configuration.DefaultSettingValueAttribute("4.193.204.42")>  _
+         Global.System.Configuration.DefaultSettingValueAttribute("66.42.55.61")>  _
         Public Property Server() As String
             Get
                 Return CType(Me("Server"),String)
@@ -123,6 +123,114 @@ Namespace My
             End Get
             Set
                 Me("LastUsername") = value
+            End Set
+        End Property
+        
+        <Global.System.Configuration.UserScopedSettingAttribute(),  _
+         Global.System.Diagnostics.DebuggerNonUserCodeAttribute(),  _
+         Global.System.Configuration.DefaultSettingValueAttribute("nlrc_dbremote")>  _
+        Public Property Username_test() As String
+            Get
+                Return CType(Me("Username_test"),String)
+            End Get
+            Set
+                Me("Username_test") = value
+            End Set
+        End Property
+        
+        <Global.System.Configuration.UserScopedSettingAttribute(),  _
+         Global.System.Diagnostics.DebuggerNonUserCodeAttribute(),  _
+         Global.System.Configuration.DefaultSettingValueAttribute("f@&LRY43uSVLw@cqw9st")>  _
+        Public Property Password_test() As String
+            Get
+                Return CType(Me("Password_test"),String)
+            End Get
+            Set
+                Me("Password_test") = value
+            End Set
+        End Property
+        
+        <Global.System.Configuration.UserScopedSettingAttribute(),  _
+         Global.System.Diagnostics.DebuggerNonUserCodeAttribute(),  _
+         Global.System.Configuration.DefaultSettingValueAttribute("test_main_nlrc_db")>  _
+        Public Property Database_test() As String
+            Get
+                Return CType(Me("Database_test"),String)
+            End Get
+            Set
+                Me("Database_test") = value
+            End Set
+        End Property
+        
+        <Global.System.Configuration.UserScopedSettingAttribute(),  _
+         Global.System.Diagnostics.DebuggerNonUserCodeAttribute(),  _
+         Global.System.Configuration.DefaultSettingValueAttribute("66.42.55.61")>  _
+        Public Property Server_test() As String
+            Get
+                Return CType(Me("Server_test"),String)
+            End Get
+            Set
+                Me("Server_test") = value
+            End Set
+        End Property
+        
+        <Global.System.Configuration.UserScopedSettingAttribute(),  _
+         Global.System.Diagnostics.DebuggerNonUserCodeAttribute(),  _
+         Global.System.Configuration.DefaultSettingValueAttribute("Test")>  _
+        Public Property Environment() As String
+            Get
+                Return CType(Me("Environment"),String)
+            End Get
+            Set
+                Me("Environment") = value
+            End Set
+        End Property
+        
+        <Global.System.Configuration.UserScopedSettingAttribute(),  _
+         Global.System.Diagnostics.DebuggerNonUserCodeAttribute(),  _
+         Global.System.Configuration.DefaultSettingValueAttribute("")>  _
+        Public Property SavedUsername() As String
+            Get
+                Return CType(Me("SavedUsername"),String)
+            End Get
+            Set
+                Me("SavedUsername") = value
+            End Set
+        End Property
+        
+        <Global.System.Configuration.UserScopedSettingAttribute(),  _
+         Global.System.Diagnostics.DebuggerNonUserCodeAttribute(),  _
+         Global.System.Configuration.DefaultSettingValueAttribute("")>  _
+        Public Property SavedUserPointer() As String
+            Get
+                Return CType(Me("SavedUserPointer"),String)
+            End Get
+            Set
+                Me("SavedUserPointer") = value
+            End Set
+        End Property
+        
+        <Global.System.Configuration.UserScopedSettingAttribute(),  _
+         Global.System.Diagnostics.DebuggerNonUserCodeAttribute(),  _
+         Global.System.Configuration.DefaultSettingValueAttribute("")>  _
+        Public Property Alternate_Server() As String
+            Get
+                Return CType(Me("Alternate_Server"),String)
+            End Get
+            Set
+                Me("Alternate_Server") = value
+            End Set
+        End Property
+        
+        <Global.System.Configuration.UserScopedSettingAttribute(),  _
+         Global.System.Diagnostics.DebuggerNonUserCodeAttribute(),  _
+         Global.System.Configuration.DefaultSettingValueAttribute("")>  _
+        Public Property Alternate_Server_Test() As String
+            Get
+                Return CType(Me("Alternate_Server_Test"),String)
+            End Get
+            Set
+                Me("Alternate_Server_Test") = value
             End Set
         End Property
     End Class

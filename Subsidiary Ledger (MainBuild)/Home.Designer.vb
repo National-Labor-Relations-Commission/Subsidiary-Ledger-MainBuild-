@@ -23,12 +23,12 @@ Partial Class Home
     <System.Diagnostics.DebuggerStepThrough()>
     Private Sub InitializeComponent()
         Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(Home))
-        Dim DataGridViewCellStyle13 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
-        Dim DataGridViewCellStyle14 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
-        Dim DataGridViewCellStyle15 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
-        Dim DataGridViewCellStyle16 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
-        Dim DataGridViewCellStyle17 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
-        Dim DataGridViewCellStyle18 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle1 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle2 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle3 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle4 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle5 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle6 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
         Me.lblWelcome = New System.Windows.Forms.Label()
         Me.PictureBox1 = New System.Windows.Forms.PictureBox()
         Me.Label2 = New System.Windows.Forms.Label()
@@ -40,18 +40,6 @@ Partial Class Home
         Me.btnRecords1 = New System.Windows.Forms.Button()
         Me.btnDashboard = New System.Windows.Forms.Button()
         Me.TabControl1 = New System.Windows.Forms.TabControl()
-        Me.tpDashboard = New System.Windows.Forms.TabPage()
-        Me.Panel28 = New System.Windows.Forms.Panel()
-        Me.Label49 = New System.Windows.Forms.Label()
-        Me.Panel9 = New System.Windows.Forms.Panel()
-        Me.Panel6 = New System.Windows.Forms.Panel()
-        Me.Panel10 = New System.Windows.Forms.Panel()
-        Me.Panel11 = New System.Windows.Forms.Panel()
-        Me.Panel5 = New System.Windows.Forms.Panel()
-        Me.Panel7 = New System.Windows.Forms.Panel()
-        Me.Panel8 = New System.Windows.Forms.Panel()
-        Me.Panel4 = New System.Windows.Forms.Panel()
-        Me.Panel3 = New System.Windows.Forms.Panel()
         Me.tpRecords = New System.Windows.Forms.TabPage()
         Me.Label89 = New System.Windows.Forms.Label()
         Me.Panel26 = New System.Windows.Forms.Panel()
@@ -67,6 +55,18 @@ Partial Class Home
         Me.btnRecordPrev = New System.Windows.Forms.Button()
         Me.btnRefresh1 = New System.Windows.Forms.Button()
         Me.btnOOP = New System.Windows.Forms.Button()
+        Me.tpDashboard = New System.Windows.Forms.TabPage()
+        Me.Panel28 = New System.Windows.Forms.Panel()
+        Me.Label49 = New System.Windows.Forms.Label()
+        Me.Panel9 = New System.Windows.Forms.Panel()
+        Me.Panel6 = New System.Windows.Forms.Panel()
+        Me.Panel10 = New System.Windows.Forms.Panel()
+        Me.Panel11 = New System.Windows.Forms.Panel()
+        Me.Panel5 = New System.Windows.Forms.Panel()
+        Me.Panel7 = New System.Windows.Forms.Panel()
+        Me.Panel8 = New System.Windows.Forms.Panel()
+        Me.Panel4 = New System.Windows.Forms.Panel()
+        Me.Panel3 = New System.Windows.Forms.Panel()
         Me.tpUser = New System.Windows.Forms.TabPage()
         Me.Panel34 = New System.Windows.Forms.Panel()
         Me.Label6 = New System.Windows.Forms.Label()
@@ -108,6 +108,7 @@ Partial Class Home
         Me.Label34 = New System.Windows.Forms.Label()
         Me.Panel23 = New System.Windows.Forms.Panel()
         Me.Panel24 = New System.Windows.Forms.Panel()
+        Me.lblBSPConversionLink3 = New System.Windows.Forms.Label()
         Me.dtpTransactionDate = New System.Windows.Forms.DateTimePicker()
         Me.Label88 = New System.Windows.Forms.Label()
         Me.tbPayor3 = New System.Windows.Forms.TextBox()
@@ -293,16 +294,15 @@ Partial Class Home
         Me.Label57 = New System.Windows.Forms.Label()
         Me.Panel37 = New System.Windows.Forms.Panel()
         Me.Label53 = New System.Windows.Forms.Label()
-        Me.lblBSPConversionLink3 = New System.Windows.Forms.Label()
         CType(Me.PictureBox1, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.Panel2.SuspendLayout()
         Me.TabControl1.SuspendLayout()
-        Me.tpDashboard.SuspendLayout()
-        Me.Panel28.SuspendLayout()
         Me.tpRecords.SuspendLayout()
         Me.Panel26.SuspendLayout()
         Me.Panel15.SuspendLayout()
         CType(Me.dvgRecords, System.ComponentModel.ISupportInitialize).BeginInit()
+        Me.tpDashboard.SuspendLayout()
+        Me.Panel28.SuspendLayout()
         Me.tpUser.SuspendLayout()
         Me.Panel34.SuspendLayout()
         Me.Panel13.SuspendLayout()
@@ -447,7 +447,7 @@ Partial Class Home
         Me.btnUser.ForeColor = System.Drawing.Color.FromArgb(CType(CType(6, Byte), Integer), CType(CType(36, Byte), Integer), CType(CType(165, Byte), Integer))
         Me.btnUser.Image = CType(resources.GetObject("btnUser.Image"), System.Drawing.Image)
         Me.btnUser.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft
-        Me.btnUser.Location = New System.Drawing.Point(7, 267)
+        Me.btnUser.Location = New System.Drawing.Point(7, 251)
         Me.btnUser.Name = "btnUser"
         Me.btnUser.Padding = New System.Windows.Forms.Padding(10, 0, 0, 0)
         Me.btnUser.Size = New System.Drawing.Size(169, 70)
@@ -466,7 +466,7 @@ Partial Class Home
         Me.btnRecords1.ForeColor = System.Drawing.Color.FromArgb(CType(CType(6, Byte), Integer), CType(CType(36, Byte), Integer), CType(CType(165, Byte), Integer))
         Me.btnRecords1.Image = CType(resources.GetObject("btnRecords1.Image"), System.Drawing.Image)
         Me.btnRecords1.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft
-        Me.btnRecords1.Location = New System.Drawing.Point(7, 191)
+        Me.btnRecords1.Location = New System.Drawing.Point(7, 99)
         Me.btnRecords1.Name = "btnRecords1"
         Me.btnRecords1.Padding = New System.Windows.Forms.Padding(10, 0, 0, 0)
         Me.btnRecords1.Size = New System.Drawing.Size(169, 70)
@@ -484,7 +484,7 @@ Partial Class Home
         Me.btnDashboard.ForeColor = System.Drawing.Color.FromArgb(CType(CType(6, Byte), Integer), CType(CType(36, Byte), Integer), CType(CType(165, Byte), Integer))
         Me.btnDashboard.Image = CType(resources.GetObject("btnDashboard.Image"), System.Drawing.Image)
         Me.btnDashboard.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft
-        Me.btnDashboard.Location = New System.Drawing.Point(7, 115)
+        Me.btnDashboard.Location = New System.Drawing.Point(7, 175)
         Me.btnDashboard.Name = "btnDashboard"
         Me.btnDashboard.Padding = New System.Windows.Forms.Padding(10, 0, 0, 0)
         Me.btnDashboard.Size = New System.Drawing.Size(169, 70)
@@ -497,8 +497,8 @@ Partial Class Home
         'TabControl1
         '
         Me.TabControl1.Alignment = System.Windows.Forms.TabAlignment.Bottom
-        Me.TabControl1.Controls.Add(Me.tpDashboard)
         Me.TabControl1.Controls.Add(Me.tpRecords)
+        Me.TabControl1.Controls.Add(Me.tpDashboard)
         Me.TabControl1.Controls.Add(Me.tpUser)
         Me.TabControl1.Controls.Add(Me.tpOOP)
         Me.TabControl1.Controls.Add(Me.tpTransaction)
@@ -515,131 +515,6 @@ Partial Class Home
         Me.TabControl1.SelectedIndex = 0
         Me.TabControl1.Size = New System.Drawing.Size(1061, 681)
         Me.TabControl1.TabIndex = 2
-        '
-        'tpDashboard
-        '
-        Me.tpDashboard.BackColor = System.Drawing.Color.Transparent
-        Me.tpDashboard.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch
-        Me.tpDashboard.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
-        Me.tpDashboard.Controls.Add(Me.Panel28)
-        Me.tpDashboard.Controls.Add(Me.Panel9)
-        Me.tpDashboard.Controls.Add(Me.Panel6)
-        Me.tpDashboard.Controls.Add(Me.Panel10)
-        Me.tpDashboard.Controls.Add(Me.Panel11)
-        Me.tpDashboard.Controls.Add(Me.Panel5)
-        Me.tpDashboard.Controls.Add(Me.Panel7)
-        Me.tpDashboard.Controls.Add(Me.Panel8)
-        Me.tpDashboard.Controls.Add(Me.Panel4)
-        Me.tpDashboard.Controls.Add(Me.Panel3)
-        Me.tpDashboard.Location = New System.Drawing.Point(4, 4)
-        Me.tpDashboard.Name = "tpDashboard"
-        Me.tpDashboard.Padding = New System.Windows.Forms.Padding(3)
-        Me.tpDashboard.Size = New System.Drawing.Size(1053, 655)
-        Me.tpDashboard.TabIndex = 0
-        Me.tpDashboard.Text = "Dashboard"
-        '
-        'Panel28
-        '
-        Me.Panel28.BackColor = System.Drawing.Color.FromArgb(CType(CType(139, Byte), Integer), CType(CType(154, Byte), Integer), CType(CType(220, Byte), Integer))
-        Me.Panel28.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
-        Me.Panel28.Controls.Add(Me.Label49)
-        Me.Panel28.Location = New System.Drawing.Point(6, 15)
-        Me.Panel28.Name = "Panel28"
-        Me.Panel28.Size = New System.Drawing.Size(1039, 35)
-        Me.Panel28.TabIndex = 14
-        '
-        'Label49
-        '
-        Me.Label49.AutoSize = True
-        Me.Label49.Font = New System.Drawing.Font("Arial", 18.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label49.ForeColor = System.Drawing.Color.White
-        Me.Label49.Location = New System.Drawing.Point(9, 3)
-        Me.Label49.Name = "Label49"
-        Me.Label49.Size = New System.Drawing.Size(166, 29)
-        Me.Label49.TabIndex = 6
-        Me.Label49.Text = "DASHBOARD"
-        Me.Label49.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
-        '
-        'Panel9
-        '
-        Me.Panel9.BackColor = System.Drawing.Color.White
-        Me.Panel9.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
-        Me.Panel9.Location = New System.Drawing.Point(724, 463)
-        Me.Panel9.Name = "Panel9"
-        Me.Panel9.Size = New System.Drawing.Size(290, 170)
-        Me.Panel9.TabIndex = 5
-        '
-        'Panel6
-        '
-        Me.Panel6.BackColor = System.Drawing.Color.White
-        Me.Panel6.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
-        Me.Panel6.Location = New System.Drawing.Point(373, 265)
-        Me.Panel6.Name = "Panel6"
-        Me.Panel6.Size = New System.Drawing.Size(290, 170)
-        Me.Panel6.TabIndex = 5
-        '
-        'Panel10
-        '
-        Me.Panel10.BackColor = System.Drawing.Color.White
-        Me.Panel10.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
-        Me.Panel10.Location = New System.Drawing.Point(373, 463)
-        Me.Panel10.Name = "Panel10"
-        Me.Panel10.Size = New System.Drawing.Size(290, 170)
-        Me.Panel10.TabIndex = 4
-        '
-        'Panel11
-        '
-        Me.Panel11.BackColor = System.Drawing.Color.White
-        Me.Panel11.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
-        Me.Panel11.Location = New System.Drawing.Point(21, 463)
-        Me.Panel11.Name = "Panel11"
-        Me.Panel11.Size = New System.Drawing.Size(290, 170)
-        Me.Panel11.TabIndex = 3
-        '
-        'Panel5
-        '
-        Me.Panel5.BackColor = System.Drawing.Color.White
-        Me.Panel5.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
-        Me.Panel5.Location = New System.Drawing.Point(724, 64)
-        Me.Panel5.Name = "Panel5"
-        Me.Panel5.Size = New System.Drawing.Size(290, 170)
-        Me.Panel5.TabIndex = 2
-        '
-        'Panel7
-        '
-        Me.Panel7.BackColor = System.Drawing.Color.White
-        Me.Panel7.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
-        Me.Panel7.Location = New System.Drawing.Point(724, 265)
-        Me.Panel7.Name = "Panel7"
-        Me.Panel7.Size = New System.Drawing.Size(290, 170)
-        Me.Panel7.TabIndex = 4
-        '
-        'Panel8
-        '
-        Me.Panel8.BackColor = System.Drawing.Color.White
-        Me.Panel8.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
-        Me.Panel8.Location = New System.Drawing.Point(21, 265)
-        Me.Panel8.Name = "Panel8"
-        Me.Panel8.Size = New System.Drawing.Size(290, 170)
-        Me.Panel8.TabIndex = 3
-        '
-        'Panel4
-        '
-        Me.Panel4.BackColor = System.Drawing.Color.White
-        Me.Panel4.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
-        Me.Panel4.Location = New System.Drawing.Point(373, 64)
-        Me.Panel4.Name = "Panel4"
-        Me.Panel4.Size = New System.Drawing.Size(290, 170)
-        Me.Panel4.TabIndex = 1
-        '
-        'Panel3
-        '
-        Me.Panel3.BackColor = System.Drawing.Color.White
-        Me.Panel3.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
-        Me.Panel3.Location = New System.Drawing.Point(21, 64)
-        Me.Panel3.Name = "Panel3"
-        Me.Panel3.Size = New System.Drawing.Size(290, 170)
-        Me.Panel3.TabIndex = 0
         '
         'tpRecords
         '
@@ -781,34 +656,34 @@ Partial Class Home
         Me.dvgRecords.BackgroundColor = System.Drawing.Color.White
         Me.dvgRecords.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D
         Me.dvgRecords.CellBorderStyle = System.Windows.Forms.DataGridViewCellBorderStyle.Raised
-        DataGridViewCellStyle13.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter
-        DataGridViewCellStyle13.BackColor = System.Drawing.SystemColors.Control
-        DataGridViewCellStyle13.Font = New System.Drawing.Font("Arial", 11.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        DataGridViewCellStyle13.ForeColor = System.Drawing.SystemColors.WindowText
-        DataGridViewCellStyle13.SelectionBackColor = System.Drawing.SystemColors.Highlight
-        DataGridViewCellStyle13.SelectionForeColor = System.Drawing.SystemColors.HighlightText
-        DataGridViewCellStyle13.WrapMode = System.Windows.Forms.DataGridViewTriState.[True]
-        Me.dvgRecords.ColumnHeadersDefaultCellStyle = DataGridViewCellStyle13
+        DataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter
+        DataGridViewCellStyle1.BackColor = System.Drawing.SystemColors.Control
+        DataGridViewCellStyle1.Font = New System.Drawing.Font("Arial", 11.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        DataGridViewCellStyle1.ForeColor = System.Drawing.SystemColors.WindowText
+        DataGridViewCellStyle1.SelectionBackColor = System.Drawing.SystemColors.Highlight
+        DataGridViewCellStyle1.SelectionForeColor = System.Drawing.SystemColors.HighlightText
+        DataGridViewCellStyle1.WrapMode = System.Windows.Forms.DataGridViewTriState.[True]
+        Me.dvgRecords.ColumnHeadersDefaultCellStyle = DataGridViewCellStyle1
         Me.dvgRecords.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize
-        DataGridViewCellStyle14.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft
-        DataGridViewCellStyle14.BackColor = System.Drawing.SystemColors.Window
-        DataGridViewCellStyle14.Font = New System.Drawing.Font("Arial Narrow", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        DataGridViewCellStyle14.ForeColor = System.Drawing.SystemColors.ControlText
-        DataGridViewCellStyle14.SelectionBackColor = System.Drawing.SystemColors.Highlight
-        DataGridViewCellStyle14.SelectionForeColor = System.Drawing.SystemColors.HighlightText
-        DataGridViewCellStyle14.WrapMode = System.Windows.Forms.DataGridViewTriState.[False]
-        Me.dvgRecords.DefaultCellStyle = DataGridViewCellStyle14
+        DataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft
+        DataGridViewCellStyle2.BackColor = System.Drawing.SystemColors.Window
+        DataGridViewCellStyle2.Font = New System.Drawing.Font("Arial Narrow", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        DataGridViewCellStyle2.ForeColor = System.Drawing.SystemColors.ControlText
+        DataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.Highlight
+        DataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText
+        DataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.[False]
+        Me.dvgRecords.DefaultCellStyle = DataGridViewCellStyle2
         Me.dvgRecords.Location = New System.Drawing.Point(15, 13)
         Me.dvgRecords.Name = "dvgRecords"
         Me.dvgRecords.ReadOnly = True
-        DataGridViewCellStyle15.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter
-        DataGridViewCellStyle15.BackColor = System.Drawing.SystemColors.Control
-        DataGridViewCellStyle15.Font = New System.Drawing.Font("Arial Narrow", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        DataGridViewCellStyle15.ForeColor = System.Drawing.SystemColors.WindowText
-        DataGridViewCellStyle15.SelectionBackColor = System.Drawing.SystemColors.Highlight
-        DataGridViewCellStyle15.SelectionForeColor = System.Drawing.SystemColors.HighlightText
-        DataGridViewCellStyle15.WrapMode = System.Windows.Forms.DataGridViewTriState.[True]
-        Me.dvgRecords.RowHeadersDefaultCellStyle = DataGridViewCellStyle15
+        DataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter
+        DataGridViewCellStyle3.BackColor = System.Drawing.SystemColors.Control
+        DataGridViewCellStyle3.Font = New System.Drawing.Font("Arial Narrow", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        DataGridViewCellStyle3.ForeColor = System.Drawing.SystemColors.WindowText
+        DataGridViewCellStyle3.SelectionBackColor = System.Drawing.SystemColors.Highlight
+        DataGridViewCellStyle3.SelectionForeColor = System.Drawing.SystemColors.HighlightText
+        DataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.[True]
+        Me.dvgRecords.RowHeadersDefaultCellStyle = DataGridViewCellStyle3
         Me.dvgRecords.RowHeadersVisible = False
         Me.dvgRecords.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.CellSelect
         Me.dvgRecords.Size = New System.Drawing.Size(996, 469)
@@ -854,6 +729,131 @@ Partial Class Home
         Me.btnOOP.Text = "Go to OOP/Collection"
         Me.btnOOP.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
         Me.btnOOP.UseVisualStyleBackColor = False
+        '
+        'tpDashboard
+        '
+        Me.tpDashboard.BackColor = System.Drawing.Color.Transparent
+        Me.tpDashboard.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch
+        Me.tpDashboard.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.tpDashboard.Controls.Add(Me.Panel28)
+        Me.tpDashboard.Controls.Add(Me.Panel9)
+        Me.tpDashboard.Controls.Add(Me.Panel6)
+        Me.tpDashboard.Controls.Add(Me.Panel10)
+        Me.tpDashboard.Controls.Add(Me.Panel11)
+        Me.tpDashboard.Controls.Add(Me.Panel5)
+        Me.tpDashboard.Controls.Add(Me.Panel7)
+        Me.tpDashboard.Controls.Add(Me.Panel8)
+        Me.tpDashboard.Controls.Add(Me.Panel4)
+        Me.tpDashboard.Controls.Add(Me.Panel3)
+        Me.tpDashboard.Location = New System.Drawing.Point(4, 4)
+        Me.tpDashboard.Name = "tpDashboard"
+        Me.tpDashboard.Padding = New System.Windows.Forms.Padding(3)
+        Me.tpDashboard.Size = New System.Drawing.Size(1053, 655)
+        Me.tpDashboard.TabIndex = 0
+        Me.tpDashboard.Text = "Dashboard"
+        '
+        'Panel28
+        '
+        Me.Panel28.BackColor = System.Drawing.Color.FromArgb(CType(CType(139, Byte), Integer), CType(CType(154, Byte), Integer), CType(CType(220, Byte), Integer))
+        Me.Panel28.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.Panel28.Controls.Add(Me.Label49)
+        Me.Panel28.Location = New System.Drawing.Point(6, 15)
+        Me.Panel28.Name = "Panel28"
+        Me.Panel28.Size = New System.Drawing.Size(1039, 35)
+        Me.Panel28.TabIndex = 14
+        '
+        'Label49
+        '
+        Me.Label49.AutoSize = True
+        Me.Label49.Font = New System.Drawing.Font("Arial", 18.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label49.ForeColor = System.Drawing.Color.White
+        Me.Label49.Location = New System.Drawing.Point(9, 3)
+        Me.Label49.Name = "Label49"
+        Me.Label49.Size = New System.Drawing.Size(166, 29)
+        Me.Label49.TabIndex = 6
+        Me.Label49.Text = "DASHBOARD"
+        Me.Label49.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
+        '
+        'Panel9
+        '
+        Me.Panel9.BackColor = System.Drawing.Color.White
+        Me.Panel9.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.Panel9.Location = New System.Drawing.Point(724, 463)
+        Me.Panel9.Name = "Panel9"
+        Me.Panel9.Size = New System.Drawing.Size(290, 170)
+        Me.Panel9.TabIndex = 5
+        '
+        'Panel6
+        '
+        Me.Panel6.BackColor = System.Drawing.Color.White
+        Me.Panel6.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.Panel6.Location = New System.Drawing.Point(373, 265)
+        Me.Panel6.Name = "Panel6"
+        Me.Panel6.Size = New System.Drawing.Size(290, 170)
+        Me.Panel6.TabIndex = 5
+        '
+        'Panel10
+        '
+        Me.Panel10.BackColor = System.Drawing.Color.White
+        Me.Panel10.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.Panel10.Location = New System.Drawing.Point(373, 463)
+        Me.Panel10.Name = "Panel10"
+        Me.Panel10.Size = New System.Drawing.Size(290, 170)
+        Me.Panel10.TabIndex = 4
+        '
+        'Panel11
+        '
+        Me.Panel11.BackColor = System.Drawing.Color.White
+        Me.Panel11.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.Panel11.Location = New System.Drawing.Point(21, 463)
+        Me.Panel11.Name = "Panel11"
+        Me.Panel11.Size = New System.Drawing.Size(290, 170)
+        Me.Panel11.TabIndex = 3
+        '
+        'Panel5
+        '
+        Me.Panel5.BackColor = System.Drawing.Color.White
+        Me.Panel5.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.Panel5.Location = New System.Drawing.Point(724, 64)
+        Me.Panel5.Name = "Panel5"
+        Me.Panel5.Size = New System.Drawing.Size(290, 170)
+        Me.Panel5.TabIndex = 2
+        '
+        'Panel7
+        '
+        Me.Panel7.BackColor = System.Drawing.Color.White
+        Me.Panel7.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.Panel7.Location = New System.Drawing.Point(724, 265)
+        Me.Panel7.Name = "Panel7"
+        Me.Panel7.Size = New System.Drawing.Size(290, 170)
+        Me.Panel7.TabIndex = 4
+        '
+        'Panel8
+        '
+        Me.Panel8.BackColor = System.Drawing.Color.White
+        Me.Panel8.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.Panel8.Location = New System.Drawing.Point(21, 265)
+        Me.Panel8.Name = "Panel8"
+        Me.Panel8.Size = New System.Drawing.Size(290, 170)
+        Me.Panel8.TabIndex = 3
+        '
+        'Panel4
+        '
+        Me.Panel4.BackColor = System.Drawing.Color.White
+        Me.Panel4.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.Panel4.Location = New System.Drawing.Point(373, 64)
+        Me.Panel4.Name = "Panel4"
+        Me.Panel4.Size = New System.Drawing.Size(290, 170)
+        Me.Panel4.TabIndex = 1
+        '
+        'Panel3
+        '
+        Me.Panel3.BackColor = System.Drawing.Color.White
+        Me.Panel3.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.Panel3.Location = New System.Drawing.Point(21, 64)
+        Me.Panel3.Name = "Panel3"
+        Me.Panel3.Size = New System.Drawing.Size(290, 170)
+        Me.Panel3.TabIndex = 0
         '
         'tpUser
         '
@@ -983,25 +983,25 @@ Partial Class Home
         '
         Me.dvgUser.BackgroundColor = System.Drawing.Color.White
         Me.dvgUser.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D
-        DataGridViewCellStyle16.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter
-        DataGridViewCellStyle16.BackColor = System.Drawing.SystemColors.Control
-        DataGridViewCellStyle16.Font = New System.Drawing.Font("Arial", 11.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        DataGridViewCellStyle16.ForeColor = System.Drawing.SystemColors.WindowText
-        DataGridViewCellStyle16.SelectionBackColor = System.Drawing.SystemColors.Highlight
-        DataGridViewCellStyle16.SelectionForeColor = System.Drawing.SystemColors.HighlightText
-        DataGridViewCellStyle16.WrapMode = System.Windows.Forms.DataGridViewTriState.[True]
-        Me.dvgUser.ColumnHeadersDefaultCellStyle = DataGridViewCellStyle16
+        DataGridViewCellStyle4.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter
+        DataGridViewCellStyle4.BackColor = System.Drawing.SystemColors.Control
+        DataGridViewCellStyle4.Font = New System.Drawing.Font("Arial", 11.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        DataGridViewCellStyle4.ForeColor = System.Drawing.SystemColors.WindowText
+        DataGridViewCellStyle4.SelectionBackColor = System.Drawing.SystemColors.Highlight
+        DataGridViewCellStyle4.SelectionForeColor = System.Drawing.SystemColors.HighlightText
+        DataGridViewCellStyle4.WrapMode = System.Windows.Forms.DataGridViewTriState.[True]
+        Me.dvgUser.ColumnHeadersDefaultCellStyle = DataGridViewCellStyle4
         Me.dvgUser.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize
         Me.dvgUser.Location = New System.Drawing.Point(13, 14)
         Me.dvgUser.Name = "dvgUser"
-        DataGridViewCellStyle17.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter
-        DataGridViewCellStyle17.BackColor = System.Drawing.SystemColors.Control
-        DataGridViewCellStyle17.Font = New System.Drawing.Font("Arial", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        DataGridViewCellStyle17.ForeColor = System.Drawing.SystemColors.WindowText
-        DataGridViewCellStyle17.SelectionBackColor = System.Drawing.SystemColors.Highlight
-        DataGridViewCellStyle17.SelectionForeColor = System.Drawing.SystemColors.HighlightText
-        DataGridViewCellStyle17.WrapMode = System.Windows.Forms.DataGridViewTriState.[True]
-        Me.dvgUser.RowHeadersDefaultCellStyle = DataGridViewCellStyle17
+        DataGridViewCellStyle5.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter
+        DataGridViewCellStyle5.BackColor = System.Drawing.SystemColors.Control
+        DataGridViewCellStyle5.Font = New System.Drawing.Font("Arial", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        DataGridViewCellStyle5.ForeColor = System.Drawing.SystemColors.WindowText
+        DataGridViewCellStyle5.SelectionBackColor = System.Drawing.SystemColors.Highlight
+        DataGridViewCellStyle5.SelectionForeColor = System.Drawing.SystemColors.HighlightText
+        DataGridViewCellStyle5.WrapMode = System.Windows.Forms.DataGridViewTriState.[True]
+        Me.dvgUser.RowHeadersDefaultCellStyle = DataGridViewCellStyle5
         Me.dvgUser.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.CellSelect
         Me.dvgUser.Size = New System.Drawing.Size(994, 467)
         Me.dvgUser.TabIndex = 2
@@ -1284,14 +1284,14 @@ Partial Class Home
         '
         Me.dvgTransaction.BackgroundColor = System.Drawing.Color.White
         Me.dvgTransaction.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D
-        DataGridViewCellStyle18.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft
-        DataGridViewCellStyle18.BackColor = System.Drawing.SystemColors.Control
-        DataGridViewCellStyle18.Font = New System.Drawing.Font("Arial", 11.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        DataGridViewCellStyle18.ForeColor = System.Drawing.SystemColors.WindowText
-        DataGridViewCellStyle18.SelectionBackColor = System.Drawing.SystemColors.Highlight
-        DataGridViewCellStyle18.SelectionForeColor = System.Drawing.SystemColors.HighlightText
-        DataGridViewCellStyle18.WrapMode = System.Windows.Forms.DataGridViewTriState.[True]
-        Me.dvgTransaction.ColumnHeadersDefaultCellStyle = DataGridViewCellStyle18
+        DataGridViewCellStyle6.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft
+        DataGridViewCellStyle6.BackColor = System.Drawing.SystemColors.Control
+        DataGridViewCellStyle6.Font = New System.Drawing.Font("Arial", 11.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        DataGridViewCellStyle6.ForeColor = System.Drawing.SystemColors.WindowText
+        DataGridViewCellStyle6.SelectionBackColor = System.Drawing.SystemColors.Highlight
+        DataGridViewCellStyle6.SelectionForeColor = System.Drawing.SystemColors.HighlightText
+        DataGridViewCellStyle6.WrapMode = System.Windows.Forms.DataGridViewTriState.[True]
+        Me.dvgTransaction.ColumnHeadersDefaultCellStyle = DataGridViewCellStyle6
         Me.dvgTransaction.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize
         Me.dvgTransaction.Location = New System.Drawing.Point(13, 49)
         Me.dvgTransaction.Name = "dvgTransaction"
@@ -1347,9 +1347,9 @@ Partial Class Home
         Me.Label34.ForeColor = System.Drawing.Color.White
         Me.Label34.Location = New System.Drawing.Point(9, 3)
         Me.Label34.Name = "Label34"
-        Me.Label34.Size = New System.Drawing.Size(159, 29)
+        Me.Label34.Size = New System.Drawing.Size(189, 29)
         Me.Label34.TabIndex = 6
-        Me.Label34.Text = "ADD AWARD"
+        Me.Label34.Text = "ADD RECORDS"
         Me.Label34.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
         '
         'Panel23
@@ -1392,6 +1392,18 @@ Partial Class Home
         Me.Panel24.Name = "Panel24"
         Me.Panel24.Size = New System.Drawing.Size(950, 500)
         Me.Panel24.TabIndex = 1
+        '
+        'lblBSPConversionLink3
+        '
+        Me.lblBSPConversionLink3.AutoSize = True
+        Me.lblBSPConversionLink3.Font = New System.Drawing.Font("Arial Narrow", 14.25!, CType(((System.Drawing.FontStyle.Bold Or System.Drawing.FontStyle.Italic) _
+                Or System.Drawing.FontStyle.Underline), System.Drawing.FontStyle))
+        Me.lblBSPConversionLink3.ForeColor = System.Drawing.Color.DimGray
+        Me.lblBSPConversionLink3.Location = New System.Drawing.Point(380, 358)
+        Me.lblBSPConversionLink3.Name = "lblBSPConversionLink3"
+        Me.lblBSPConversionLink3.Size = New System.Drawing.Size(43, 23)
+        Me.lblBSPConversionLink3.TabIndex = 31
+        Me.lblBSPConversionLink3.Text = "Link"
         '
         'dtpTransactionDate
         '
@@ -3527,18 +3539,6 @@ Partial Class Home
         Me.Label53.Text = "UPDATE USER"
         Me.Label53.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
         '
-        'lblBSPConversionLink3
-        '
-        Me.lblBSPConversionLink3.AutoSize = True
-        Me.lblBSPConversionLink3.Font = New System.Drawing.Font("Arial Narrow", 14.25!, CType(((System.Drawing.FontStyle.Bold Or System.Drawing.FontStyle.Italic) _
-                Or System.Drawing.FontStyle.Underline), System.Drawing.FontStyle))
-        Me.lblBSPConversionLink3.ForeColor = System.Drawing.Color.DimGray
-        Me.lblBSPConversionLink3.Location = New System.Drawing.Point(380, 358)
-        Me.lblBSPConversionLink3.Name = "lblBSPConversionLink3"
-        Me.lblBSPConversionLink3.Size = New System.Drawing.Size(43, 23)
-        Me.lblBSPConversionLink3.TabIndex = 31
-        Me.lblBSPConversionLink3.Text = "Link"
-        '
         'Home
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
@@ -3561,9 +3561,6 @@ Partial Class Home
         Me.Panel2.ResumeLayout(False)
         Me.Panel2.PerformLayout()
         Me.TabControl1.ResumeLayout(False)
-        Me.tpDashboard.ResumeLayout(False)
-        Me.Panel28.ResumeLayout(False)
-        Me.Panel28.PerformLayout()
         Me.tpRecords.ResumeLayout(False)
         Me.tpRecords.PerformLayout()
         Me.Panel26.ResumeLayout(False)
@@ -3571,6 +3568,9 @@ Partial Class Home
         Me.Panel15.ResumeLayout(False)
         Me.Panel15.PerformLayout()
         CType(Me.dvgRecords, System.ComponentModel.ISupportInitialize).EndInit()
+        Me.tpDashboard.ResumeLayout(False)
+        Me.Panel28.ResumeLayout(False)
+        Me.Panel28.PerformLayout()
         Me.tpUser.ResumeLayout(False)
         Me.tpUser.PerformLayout()
         Me.Panel34.ResumeLayout(False)

@@ -3,7 +3,7 @@
   <Profiles />
   <Settings>
     <Setting Name="Server" Type="System.String" Scope="User">
-      <Value Profile="(Default)">4.193.204.42</Value>
+      <Value Profile="(Default)">66.42.55.61</Value>
     </Setting>
     <Setting Name="Database" Type="System.String" Scope="User">
       <Value Profile="(Default)">ects</Value>
@@ -18,6 +18,33 @@
       <Value Profile="(Default)">False</Value>
     </Setting>
     <Setting Name="LastUsername" Type="System.String" Scope="User">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="Username_test" Type="System.String" Scope="User">
+      <Value Profile="(Default)">nlrc_dbremote</Value>
+    </Setting>
+    <Setting Name="Password_test" Type="System.String" Scope="User">
+      <Value Profile="(Default)">f@&amp;LRY43uSVLw@cqw9st</Value>
+    </Setting>
+    <Setting Name="Database_test" Type="System.String" Scope="User">
+      <Value Profile="(Default)">test_main_nlrc_db</Value>
+    </Setting>
+    <Setting Name="Server_test" Type="System.String" Scope="User">
+      <Value Profile="(Default)">66.42.55.61</Value>
+    </Setting>
+    <Setting Name="Environment" Type="System.String" Scope="User">
+      <Value Profile="(Default)">Test</Value>
+    </Setting>
+    <Setting Name="SavedUsername" Type="System.String" Scope="User">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="SavedUserPointer" Type="System.String" Scope="User">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="Alternate_Server" Type="System.String" Scope="User">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="Alternate_Server_Test" Type="System.String" Scope="User">
       <Value Profile="(Default)" />
     </Setting>
   </Settings>

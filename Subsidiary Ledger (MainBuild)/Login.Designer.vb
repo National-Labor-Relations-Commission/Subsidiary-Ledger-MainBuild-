@@ -36,6 +36,8 @@ Partial Class Login
         Me.tbPassword = New System.Windows.Forms.TextBox()
         Me.Label1 = New System.Windows.Forms.Label()
         Me.PictureBox1 = New System.Windows.Forms.PictureBox()
+        Me.Label5 = New System.Windows.Forms.Label()
+        Me.lblServerStatus = New System.Windows.Forms.Label()
         Me.Panel1.SuspendLayout()
         Me.Panel2.SuspendLayout()
         CType(Me.PictureBox3, System.ComponentModel.ISupportInitialize).BeginInit()
@@ -141,6 +143,7 @@ Partial Class Login
         '
         'tbUsername
         '
+        Me.tbUsername.CharacterCasing = System.Windows.Forms.CharacterCasing.Upper
         Me.tbUsername.Font = New System.Drawing.Font("Arial", 12.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.tbUsername.Location = New System.Drawing.Point(80, 146)
         Me.tbUsername.Name = "tbUsername"
@@ -195,12 +198,38 @@ Partial Class Login
         Me.PictureBox1.TabIndex = 3
         Me.PictureBox1.TabStop = False
         '
+        'Label5
+        '
+        Me.Label5.AutoSize = True
+        Me.Label5.BackColor = System.Drawing.Color.Transparent
+        Me.Label5.Font = New System.Drawing.Font("Arial", 12.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label5.ForeColor = System.Drawing.Color.Black
+        Me.Label5.Location = New System.Drawing.Point(425, 405)
+        Me.Label5.Name = "Label5"
+        Me.Label5.Size = New System.Drawing.Size(122, 19)
+        Me.Label5.TabIndex = 13
+        Me.Label5.Text = "Server Status :"
+        '
+        'lblServerStatus
+        '
+        Me.lblServerStatus.AutoSize = True
+        Me.lblServerStatus.BackColor = System.Drawing.Color.Transparent
+        Me.lblServerStatus.Font = New System.Drawing.Font("Arial", 12.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblServerStatus.ForeColor = System.Drawing.Color.Black
+        Me.lblServerStatus.Location = New System.Drawing.Point(553, 405)
+        Me.lblServerStatus.Name = "lblServerStatus"
+        Me.lblServerStatus.Size = New System.Drawing.Size(112, 19)
+        Me.lblServerStatus.TabIndex = 14
+        Me.lblServerStatus.Text = "Server Status"
+        '
         'Login
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.BackgroundImage = Global.Subsidiary_Ledger__MainBuild_.My.Resources.Resources.background
         Me.ClientSize = New System.Drawing.Size(784, 461)
+        Me.Controls.Add(Me.lblServerStatus)
+        Me.Controls.Add(Me.Label5)
         Me.Controls.Add(Me.Label1)
         Me.Controls.Add(Me.PictureBox1)
         Me.Controls.Add(Me.Panel1)
@@ -235,4 +264,6 @@ Partial Class Login
     Friend WithEvents PictureBox3 As PictureBox
     Friend WithEvents Panel2 As Panel
     Friend WithEvents cbRemember As CheckBox
+    Friend WithEvents Label5 As Label
+    Friend WithEvents lblServerStatus As Label
 End Class
